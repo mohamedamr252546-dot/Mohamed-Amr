@@ -37,3 +37,6 @@ A personal mobile number was not embedded in this public portfolio. For a public
 - Replaced the main profile portrait with the latest user-provided formal photo.
 - Kept the previously provided seaside photo in the About section.
 - Personal mobile number is not embedded in this public website. Add only a dedicated project contact number with parent/guardian approval.
+
+## Design preference
+- This version intentionally contains no personal photos or portrait images, per the site owner's preference.

@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace YOUR-DOMAIN.com with your real domain after publishing.
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://mohamedamr252546-dot.github.io/Mohamed-Amr/sitemap.xml

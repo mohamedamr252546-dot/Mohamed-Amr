@@ -1,23 +1,39 @@
-# Mohamed Amr Gouda — Personal Website
+# Mohamed Amr Gouda — Updated Portfolio
 
-## Included
-- `index.html`: Arabic/English responsive personal website, SEO metadata and Schema.org ProfilePage/Person JSON-LD.
-- `style.css`: Visual design and responsive layout.
-- `script.js`: Language toggle and current year.
-- `robots.txt`: Crawler access rules.
-- `sitemap.xml`: Sitemap template.
-- `llms.txt`: Plain-text profile summary for AI systems that choose to read it.
+## What's included
+- `index.html`: refreshed bilingual personal portfolio.
+- `style.css`: responsive dark-blue visual identity.
+- `script.js`: Arabic/English language toggle and dynamic year.
+- `projects/`: three individual project detail pages.
+- `robots.txt` and `sitemap.xml`: configured for the existing GitHub Pages address.
+- `llms.txt`: concise, factual profile information for AI systems that choose to read it.
 
-## Before publishing
-1. Choose and register a domain you control.
-2. Replace every `YOUR-DOMAIN.com` in `index.html`, `robots.txt`, and `sitemap.xml` with that exact domain.
-3. Review the project descriptions and remove anything that is not accurate.
-4. Publish all files in the site's public root folder.
-5. Add the domain to Google Search Console, verify ownership, submit `/sitemap.xml`, and inspect the home page URL.
-6. Keep public profiles consistent and link to this site from profiles you control.
+## Publish the update to your existing GitHub Pages repository
+Your current site URL is:
+https://mohamedamr252546-dot.github.io/Mohamed-Amr/
 
-## Important
-This starter package does not publish the website or guarantee Google indexing, a Knowledge Panel, or AI answers. Search engines decide whether and when to crawl, index, and display the information. The site intentionally contains no private contact details, home address, age, school, or unverified credentials.
+1. Open the repository that publishes `Mohamed-Amr`.
+2. Upload the **contents** of this ZIP's `mohamed-amr-gouda-site` folder into the repository root (not the containing folder itself).
+3. Allow GitHub Pages to deploy the commit.
+4. Open the site and test the home page plus all three project links.
+5. In Google Search Console, add the exact Pages URL/property if not already added, then submit:
+   `https://mohamedamr252546-dot.github.io/Mohamed-Amr/sitemap.xml`
 
-## Privacy note
-The personal mobile number and residential location were intentionally not added to the public site. If a public WhatsApp contact is needed, use a dedicated project/business number with parent or guardian approval.
+## Before adding more personal information
+This public portfolio intentionally does not publish a home address or personal mobile number. For inquiries, use a dedicated public project contact channel only with parent/guardian approval. Add a profile photo only if you choose a suitable image to publish.
+
+## Accuracy
+Project pages describe only the known project concepts and functions. Add screenshots, demo links, awards, certificates, or additional claims only after verifying that they are accurate and public.
+
+
+## Added photos
+- `assets/mohamed-amr-profile.jpg`: formal profile portrait used in the hero section and social preview metadata.
+- `assets/mohamed-amr-at-sea.jpg`: second user-provided photo used in the about section.
+
+## Contact privacy
+A personal mobile number was not embedded in this public portfolio. For a public WhatsApp button, use a dedicated project number managed with a parent/guardian rather than a personal number.
+
+## Latest update
+- Replaced the main profile portrait with the latest user-provided formal photo.
+- Kept the previously provided seaside photo in the About section.
+- Personal mobile number is not embedded in this public website. Add only a dedicated project contact number with parent/guardian approval.

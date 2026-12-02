@@ -1,7 +1,20 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/projects/almonqez-pro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/projects/amr-library.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/projects/web-and-games.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/almonqez-pro.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/amr-library.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamedamr252546-dot.github.io/Mohamed-Amr/web-and-games.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
